@@ -1,4 +1,10 @@
 .env
 __pycache__/
-*.pyc
-.env
+*.py[cod]
+*.so
+.venv/
+venv/
+track-b/
+.pytest_cache/
+.vscode/
+.idea/
